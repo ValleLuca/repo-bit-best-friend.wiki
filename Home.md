@@ -1,21 +1,21 @@
 ----------------------------------------------------------------
 
-Api Gateway -> Postman:
-- Daniela
-- Laura
-Lambda FriendsManager:
-- Valle
-- Nina
-- Fabio
-Lambda UserManager:
-- Ignazio
-- Alfredo
-- Fabio
-DB :
-- Antonello
-- Francesca
-Bucket s3:
-Anyone
+# Api Gateway -> Postman:
+*  Daniela
+* Laura
+# Lambda FriendsManager:
+* Valle
+* Nina
+* Fabio
+# Lambda UserManager:
+* Ignazio
+* Alfredo
+* Fabio
+# DB :
+* Antonello
+* Francesca
+# Bucket s3:
+_Anyone_
 
 
 User: Chi è? 3 utenti.

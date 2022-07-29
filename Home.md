@@ -62,3 +62,5 @@ CIBI (ID, CIBO)
 MUSICA (ID, MUSICA)
 SPORT (ID, SPORT)
 
+![academy_project-bitbestfriends drawio](https://user-images.githubusercontent.com/106405594/181717985-016fb229-a74d-4d69-a1e1-e60021e21064.png)
+

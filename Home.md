@@ -1,8 +1,9 @@
 ----------------------------------------------------------------
 
 # Api Gateway -> Postman:
-*  Daniela
+* Daniela
 * Laura
+* Tiziano
 # Lambda FriendsManager:
 * Valle
 * Nina
